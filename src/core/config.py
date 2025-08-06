@@ -8,10 +8,10 @@ class Settings(BaseSettings):
     VERSION: str = "0.1.0"
 
     # LLM Settings
-    LLM_KEY: str = ""
-    LLM_MODEL: str = ""
-    LLM_PROVIDER: str = ""
-    LLM_EMBEDDING_MODEL: str = ""
+    LLM_KEY: str = "AIzaSyD-pkbgYRFWMaNT5GY8tEVRltiYlDky06M"
+    LLM_MODEL: str = "gemini-pro"
+    LLM_PROVIDER: str = "google_genai"
+    LLM_EMBEDDING_MODEL: str = "embedding-001"
 
     # Environment settings
     BASE_URL: str = ""
@@ -110,6 +110,5 @@ class Settings(BaseSettings):
     class Config:
         env_file = ".env"
         case_sensitive = True
-
 
 settings = Settings()

@@ -27,7 +27,7 @@ async def create_session(payload: SessionCreate):
 
 
 @session_router.get(
-    "/", response_model=APIResponse[SessionRead], summary="List sessions"
+    "/", response_model=APIResponse[list[SessionRead]], summary="List sessions"
 )
 async def list_sessions(
     _: Annotated[dict[str, Any], Depends(require_auth)],
